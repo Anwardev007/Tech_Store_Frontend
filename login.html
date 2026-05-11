@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login - TechStore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="checkLoginStatus()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+
+    <!-- HERO -->
+    <section class="login-hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Welcome Back</h1>
+            <p>Login to your TechStore account</p>
+        </div>
+
+    </section>
+
+
+
+    <!-- LOGIN SECTION -->
+    <section class="login-section">
+
+        <div class="login-layout">
+
+            <!-- LOGIN FORM -->
+            <div class="login-container">
+
+                <h2>Login to Your Account</h2>
+
+                <form class="login-form" onsubmit="return validateLogin()">
+
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Enter your password">
+
+                    <div class="login-options">
+                        <label>
+                            <input type="checkbox"> Remember me
+                        </label>
+
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit">Login</button>
+
+                    <p class="register-link">
+                        Don't have an account?
+                        <a href="register.html">Register</a>
+                    </p>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- BENEFITS -->
+            <div class="login-benefits">
+
+                <h2>Why Create an Account?</h2>
+
+                <ul>
+                    <li>✔ Faster checkout</li>
+                    <li>✔ Track your orders</li>
+                    <li>✔ Exclusive deals & offers</li>
+                    <li>✔ Save your favorite products</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>TechStore</h3>
+                <p>Your trusted technology store.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Customer Support</h3>
+                <p>Email: support@techstore.com</p>
+                <p>Phone: +44 12345678</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

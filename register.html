@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Register - TechStore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="checkLoginStatus()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="login-hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Create Account</h1>
+            <p>Join TechStore and start shopping</p>
+        </div>
+    </section>
+
+
+    <!-- REGISTER SECTION -->
+    <section class="login-section">
+
+        <div class="login-layout">
+
+            <!-- FORM -->
+            <div class="login-container">
+
+                <h2>Register</h2>
+
+                <form onsubmit="return registerUser()">
+
+                    <label>Name</label>
+                    <input type="text" id="regName" placeholder="Enter your name">
+
+                    <label>Email</label>
+                    <input type="email" id="regEmail" placeholder="Enter your email">
+
+                    <label>Password</label>
+                    <input type="password" id="regPassword" placeholder="Enter password">
+
+                    <button type="submit">Register</button>
+
+                    <p class="register-link">
+                        Already have an account?
+                        <a href="login.html">Login</a>
+                    </p>
+
+                </form>
+
+            </div>
+
+
+            <!-- BENEFITS -->
+            <div class="login-benefits">
+
+                <h2>Why Join Us?</h2>
+
+                <ul>
+                    <li>✔ Faster checkout</li>
+                    <li>✔ Track orders</li>
+                    <li>✔ Exclusive deals</li>
+                    <li>✔ Save cart items</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+
+            <div>
+                <h3>TechStore</h3>
+                <p>Your trusted technology store.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Support</h3>
+                <p>Email: support@techstore.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

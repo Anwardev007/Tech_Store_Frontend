@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Contact - TechStore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="checkLoginStatus()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html" class="active">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="contact-hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Contact TechStore</h1>
+            <p>We’re here to help you with your questions.</p>
+        </div>
+
+    </section>
+
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+
+        <div class="contact-layout">
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form">
+
+                <h2>Send us a message</h2>
+
+                <form class="contact-modern-form" onsubmit="return validateContact()">
+
+                    <label>Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+
+                    <label>Email Address</label>
+                    <input type="email" id="contactEmail" placeholder="Enter your email">
+
+                    <label>Your Message</label>
+                    <textarea id="message" placeholder="Write your message"></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- CONTACT INFO -->
+            <div class="contact-info">
+
+                <h2>Contact Information</h2>
+
+                <div class="info-card">
+                    <h3>Email</h3>
+                    <p>support@techstore.com</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Phone</h3>
+                    <p>+44 12345678</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Location</h3>
+                    <p>Birmingham, United Kingdom</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MAP + DETAILS -->
+    <section class="contact-map">
+
+        <div class="map-layout">
+
+            <div class="map-container">
+
+                <iframe src="https://www.google.com/maps?q=Birmingham%20City%20University&output=embed" width="100%"
+                    height="350" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+
+            </div>
+
+            <div class="map-info">
+
+                <h2>Visit Our Store</h2>
+
+                <p>Our store is located near Birmingham City University.
+                    You can visit us during working hours for assistance
+                    with any products or services.</p>
+
+                <p><strong>Opening Hours</strong></p>
+
+                <ul>
+                    <li>Mon - Fri : 9:00 AM - 6:00 PM</li>
+                    <li>Saturday : 10:00 AM - 4:00 PM</li>
+                    <li>Sunday : Closed</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CALL TO ACTION -->
+    <section class="contact-cta">
+
+        <h2>Need Quick Support?</h2>
+        <p>Our support team is ready to assist you.</p>
+
+        <a href="products.html" class="btn">Browse Products</a>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>TechStore</h3>
+                <p>Your trusted technology store.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Customer Support</h3>
+                <p>Email: support@techstore.com</p>
+                <p>Phone: +44 12345678</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

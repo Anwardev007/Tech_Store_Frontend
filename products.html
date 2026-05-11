@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TechStore - Products</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="checkLoginStatus(); loadProducts()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+
+    <!-- HERO BANNER -->
+    <section class="products-hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Our Technology Collection</h1>
+            <p>Discover powerful laptops, smartphones and accessories.</p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PRODUCT SECTION -->
+    <section class="products-layout">
+
+        <!-- SIDEBAR FILTER -->
+        <div class="product-sidebar">
+
+            <h3>Categories</h3>
+
+            <ul>
+                <li><a href="#">All Products</a></li>
+                <li><a href="#">Laptops</a></li>
+                <li><a href="#">Smartphones</a></li>
+                <li><a href="#">Accessories</a></li>
+            </ul>
+
+
+            <h3>Price Range</h3>
+
+            <ul>
+                <li><a href="#">Under $200</a></li>
+                <li><a href="#">$200 - $500</a></li>
+                <li><a href="#">$500 - $1000</a></li>
+            </ul>
+
+        </div>
+
+
+
+        <!-- PRODUCT GRID -->
+        <div class="products-container">
+
+            <div class="product-grid" id="product-list">
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- PROMO BANNER -->
+    <section class="promo-banner">
+
+        <h2>Summer Tech Sale</h2>
+        <p>Up to 40% discount on selected products.</p>
+
+        <a href="#" class="btn">Shop Deals</a>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>TechStore</h3>
+                <p>Your trusted technology store.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Customer Support</h3>
+                <p>Email: support@techstore.com</p>
+                <p>Phone: +44 12345678</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

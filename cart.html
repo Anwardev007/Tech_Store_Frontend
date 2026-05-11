@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TechStore - Cart</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="displayCart(); checkLoginStatus()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html" class="active">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+
+        </nav>
+
+    </header>
+    <!-- CART HERO -->
+    <section class="cart-hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1>Your Shopping Cart</h1>
+            <p>Review your selected products and proceed to checkout.</p>
+        </div>
+
+    </section>
+
+
+
+    <!-- CART SECTION -->
+    <section class="cart-page">
+
+        <h1 class="page-title">Shopping Cart</h1>
+
+        <div class="cart-container">
+
+            <div class="cart-items">
+
+                <h2>Your Items</h2>
+
+                <div id="cart-items"></div>
+
+            </div>
+
+
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <p>Total Amount</p>
+
+                <h3 id="total"></h3>
+
+                <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+
+                <a href="products.html" class="continue-shopping">Continue Shopping</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>TechStore</h3>
+                <p>Your trusted technology store.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Customer Support</h3>
+                <p>Email: support@techstore.com</p>
+                <p>Phone: +44 12345678</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

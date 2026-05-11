@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TechStore - Product Details</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="checkLoginStatus(); loadProductDetails()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+    <!-- PRODUCT DETAILS -->
+    <section class="product-details">
+
+        <div class="product-details-container">
+
+            <div class="product-image">
+                <img id="product-img" src="">
+            </div>
+
+            <div class="product-info">
+
+                <h1 id="product-name"></h1>
+
+                <p class="price" id="product-price"></p>
+
+                <p class="product-description" id="product-desc"></p>
+
+                <p id="product-stock"></p>
+
+                <div class="product-actions">
+                    <button id="add-btn">Add to Cart</button>
+                    <div class="quantity-box">
+
+                        <button onclick="decreaseQty()">-</button>
+
+                        <span id="qty">1</span>
+
+                        <button onclick="increaseQty()">+</button>
+
+                    </div>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- SPECIFICATIONS -->
+    <section class="specifications">
+
+        <h2>Product Specifications</h2>
+
+        <table class="spec-table">
+
+            <tr>
+                <th>Specification</th>
+                <th>Details</th>
+            </tr>
+
+            <tr>
+                <td>Processor</td>
+                <td>Intel Core i7</td>
+            </tr>
+
+            <tr>
+                <td>RAM</td>
+                <td>16GB</td>
+            </tr>
+
+            <tr>
+                <td>Storage</td>
+                <td>512GB SSD</td>
+            </tr>
+
+            <tr>
+                <td>Display</td>
+                <td>15.6 inch Full HD</td>
+            </tr>
+
+            <tr>
+                <td>Graphics</td>
+                <td>NVIDIA RTX 3050</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>TechStore</h3>
+                <p>Your trusted technology store.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Customer Support</h3>
+                <p>Email: support@techstore.com</p>
+                <p>Phone: +44 12345678</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

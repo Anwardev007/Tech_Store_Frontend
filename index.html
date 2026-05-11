@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>TechStore - Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body onload="checkLoginStatus()">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <p>Free Shipping on Orders Above $200</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">TechStore</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+            <span id="user-name" class="user-name" style="display:none;"></span>
+
+            <a href="login.html" id="login-link">Login</a>
+
+            <button onclick="logout()" id="logout-btn" class="logout-btn" style="display:none;">
+                Logout
+            </button>
+        </nav>
+
+    </header>
+
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Discover The Latest Technology</h1>
+
+            <p>Premium laptops, smartphones and accessories at unbeatable prices.</p>
+
+            <a href="products.html" class="btn">Shop Now</a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <img src="images/laptop1.png">
+                <h3>Laptops</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="images/mobile1.png">
+                <h3>Smartphones</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="images/headphone1.png">
+                <h3>Accessories</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured">
+
+        <h2 class="section-title">Featured Products</h2>
+
+        <div class="product-grid-home">
+
+            <div class="product-grid-home">
+
+                <div class="product-card">
+                    <img src="images/laptop1.png">
+                    <h3>Gaming Laptop</h3>
+                    <p>$800</p>
+                    <button onclick="addToCart('Laptop',800)">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/mobile1.png">
+                    <h3>Smartphone</h3>
+                    <p>$500</p>
+                    <button onclick="addToCart('Smartphone',500)">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/headphone1.png">
+                    <h3>Wireless Headphones</h3>
+                    <p>$120</p>
+                    <button onclick="addToCart('Headphones',120)">Add to Cart</button>
+                </div>
+
+            </div>
+
+    </section>
+
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="features">
+
+        <h2>Why Choose TechStore?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature">
+                <h3>Quality Products</h3>
+                <p>We provide high quality electronics and accessories.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Secure Payments</h3>
+                <p>Your payments are safe and encrypted.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Fast Delivery</h3>
+                <p>Quick delivery across multiple regions.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <h2>Subscribe for Latest Deals</h2>
+
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <!-- BRAND -->
+            <div class="footer-brand">
+                <h3>TechStore</h3>
+                <p>Your trusted store for the latest technology products.</p>
+
+                <div class="social-icons">
+                    <img src="./images/facebook.png" alt="facebook">
+                    <img src="./images/twitter.png" alt="twitter">
+                    <img src="./images/instagram.png" alt="instagram">
+                    <img src="./images/youtube.png" alt="youtube">
+                </div>
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="cart.html">Cart</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+
+            <!-- STORE GALLERY -->
+            <div class="footer-gallery">
+                <h3>Our Products</h3>
+
+                <div class="gallery-grid">
+                    <img src="./images/laptop1.png">
+                    <img src="./images/mobile1.png">
+                    <img src="./images/headphone1.png">
+                    <img src="./images/laptop1.png">
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- PAYMENT METHODS -->
+        <div class="payment-section">
+
+            <p>We Accept</p>
+
+            <div class="payment-icons">
+                <img src="images/visa.png">
+                <img src="images/mastercard.png">
+                <img src="images/paypal.png">
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+            <p>© 2026 TechStore. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
